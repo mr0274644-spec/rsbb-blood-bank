@@ -1,0 +1,6 @@
+{
+  "name": "Rapidly Spread Blood Bank (RSBB)",
+  "description": "Volunteer blood donation platform connecting donors with patients across Bangladesh. Save lives with RSBB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
